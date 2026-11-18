@@ -10,10 +10,12 @@
   "projects": {
     "simpul": {
       "repository": "https://github.com/zeyniaa/Simpul",
-      "source_commit": "165565585d0861f70eda27875d057de2049e1453",
-      "capture_note": "Repository browser acceptance server; synthetic accounts and workflow catalog, no live HR records.",
+      "source_commit": "d3ac9f1b22b91d5ca6fb4b8580c590cfdc783b7c",
+      "capture_note": "Five screenshots supplied by the portfolio owner: sign in, welcome, conversational workspace, workflow guide, admin workflow library. Full images preserved with contain fitting; project description checked against current GitHub architecture and source.",
       "composition": "compositions/simpul.html",
-      "output": "../assets/videos/simpul.mp4"
+      "output": "../assets/videos/simpul.mp4",
+      "capture_date": "2026-11-18",
+      "duration_seconds": 15
     },
     "dokumen": {
       "repository": "https://github.com/zeyniaa/DokumenTanya",
