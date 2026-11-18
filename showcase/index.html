@@ -1,15 +1,15 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=1280,height=720"><title>Simpul - Connected Agentic Workflows</title><script src="vendor/gsap.min.js"></script><style>*{box-sizing:border-box;margin:0}html,body,#root{width:1280px;height:720px;overflow:hidden;background:#f7eef0}#root{position:relative}.clip,.screen{position:absolute;inset:0}.screen{opacity:0;visibility:hidden}#screen1{opacity:1;visibility:visible}.screen img{width:100%;height:100%;object-fit:contain;display:block}</style></head><body><main id="root" data-composition-id="simpul" data-start="0" data-duration="15" data-width="1280" data-height="720" data-fps="24"><figure id="clip-1" class="clip" data-start="0" data-duration="15" data-track-index="1"><div id="screen1" class="screen"><img src="screens/simpul-01.webp" alt="Simpul: Sign in"></div></figure>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=1280,height=720"><title>Simpul - Connected Agentic Workflows</title><script src="vendor/gsap.min.js"></script><style>*{box-sizing:border-box;margin:0}html,body,#root{width:1280px;height:720px;overflow:hidden;background:#f7eef0}#root{position:relative}.clip,.screen{position:absolute;inset:0}.screen{opacity:0;visibility:hidden}#screen1{opacity:1;visibility:visible}.screen img{width:100%;height:100%;object-fit:cover;display:block}</style></head><body><main id="root" data-composition-id="simpul" data-start="0" data-duration="15" data-width="1280" data-height="720" data-fps="24"><figure id="clip-1" class="clip" data-start="0" data-duration="15" data-track-index="1"><div id="screen1" class="screen"><img src="screens/simpul-01.webp" alt="Simpul: Sign in"></div></figure>
 <figure id="clip-2" class="clip" data-start="0" data-duration="15" data-track-index="2"><div id="screen2" class="screen"><img src="screens/simpul-02.webp" alt="Simpul: Welcome"></div></figure>
 <figure id="clip-3" class="clip" data-start="0" data-duration="15" data-track-index="3"><div id="screen3" class="screen"><img src="screens/simpul-03.webp" alt="Simpul: Conversational workspace"></div></figure>
 <figure id="clip-4" class="clip" data-start="0" data-duration="15" data-track-index="4"><div id="screen4" class="screen"><img src="screens/simpul-04.webp" alt="Simpul: Workflow guide"></div></figure>
 <figure id="clip-5" class="clip" data-start="0" data-duration="15" data-track-index="5"><div id="screen5" class="screen"><img src="screens/simpul-05.webp" alt="Simpul: Admin workflow library"></div></figure></main><script>const timeline=gsap.timeline({paused:true});
 timeline.set('#screen1',{autoAlpha:1,scale:1},0);
-timeline.to('#screen1',{autoAlpha:0,x:-10,duration:.5,ease:'power2.inOut'},3);
-timeline.fromTo('#screen2',{autoAlpha:0,x:12,scale:.99},{autoAlpha:1,x:0,scale:1,duration:.65,ease:'power3.out'},3);
-timeline.to('#screen2',{autoAlpha:0,x:-10,duration:.5,ease:'power2.inOut'},6);
-timeline.fromTo('#screen3',{autoAlpha:0,x:12,scale:.99},{autoAlpha:1,x:0,scale:1,duration:.65,ease:'power3.out'},6);
-timeline.to('#screen3',{autoAlpha:0,x:-10,duration:.5,ease:'power2.inOut'},9);
-timeline.fromTo('#screen4',{autoAlpha:0,x:12,scale:.99},{autoAlpha:1,x:0,scale:1,duration:.65,ease:'power3.out'},9);
-timeline.to('#screen4',{autoAlpha:0,x:-10,duration:.5,ease:'power2.inOut'},12);
-timeline.fromTo('#screen5',{autoAlpha:0,x:12,scale:.99},{autoAlpha:1,x:0,scale:1,duration:.65,ease:'power3.out'},12);
+timeline.to('#screen1',{autoAlpha:0,duration:.5,ease:'power2.inOut'},3);
+timeline.fromTo('#screen2',{autoAlpha:0},{autoAlpha:1,duration:.65,ease:'power3.out'},3);
+timeline.to('#screen2',{autoAlpha:0,duration:.5,ease:'power2.inOut'},6);
+timeline.fromTo('#screen3',{autoAlpha:0},{autoAlpha:1,duration:.65,ease:'power3.out'},6);
+timeline.to('#screen3',{autoAlpha:0,duration:.5,ease:'power2.inOut'},9);
+timeline.fromTo('#screen4',{autoAlpha:0},{autoAlpha:1,duration:.65,ease:'power3.out'},9);
+timeline.to('#screen4',{autoAlpha:0,duration:.5,ease:'power2.inOut'},12);
+timeline.fromTo('#screen5',{autoAlpha:0},{autoAlpha:1,duration:.65,ease:'power3.out'},12);
 window.__timelines=window.__timelines||{};window.__timelines.simpul=timeline;timeline.seek(0);</script></body></html>

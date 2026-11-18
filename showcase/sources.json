@@ -11,7 +11,7 @@
     "simpul": {
       "repository": "https://github.com/zeyniaa/Simpul",
       "source_commit": "d3ac9f1b22b91d5ca6fb4b8580c590cfdc783b7c",
-      "capture_note": "Five screenshots supplied by the portfolio owner: sign in, welcome, conversational workspace, workflow guide, admin workflow library. Full images preserved with contain fitting; project description checked against current GitHub architecture and source.",
+      "capture_note": "Five screenshots supplied by the portfolio owner: sign in, welcome, conversational workspace, workflow guide, admin workflow library. Images fill the 16:9 frame with minimal edge cropping and opacity-only transitions; project description checked against current GitHub architecture and source.",
       "composition": "compositions/simpul.html",
       "output": "../assets/videos/simpul.mp4",
       "capture_date": "2026-11-18",
