@@ -59,7 +59,7 @@
       "duration_seconds": 16,
       "composition": "compositions/rehat.html",
       "output": "../assets/videos/rehat.mp4",
-      "capture_note": "Owner-provided screenshots: upload, processing, passed, not passed. Patient documents, clinical summary and extracted content permanently covered before saving public images. Scores are screenshot UI examples, not model benchmark accuracy. Administrative baseline only; authenticity and tampering are not assessed."
+      "capture_note": "Updated owner-provided screenshots: new upload page, processing, passed result, delete confirmation. Patient document, clinical summary and identifying text permanently covered. Dialog background rebuilt from sanitized screenshot. Example UI scores are not accuracy metrics."
     }
   }
 }
