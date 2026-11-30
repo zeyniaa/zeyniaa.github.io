@@ -51,6 +51,15 @@
       "capture_note": "Repository Vite analytics frontend. Public login, manual registration-form editor and custom-field panel; no backend analytics data fabricated.",
       "composition": "compositions/kada.html",
       "output": "../assets/videos/kada.mp4"
+    },
+    "rehat": {
+      "repository": "https://github.com/zeyniaa/rehat",
+      "readme_blob_sha": "0418e6ffdcd86a54c58d5dc7fd14ffa396bd10c1",
+      "capture_date": "2026-11-30",
+      "duration_seconds": 16,
+      "composition": "compositions/rehat.html",
+      "output": "../assets/videos/rehat.mp4",
+      "capture_note": "Owner-provided screenshots: upload, processing, passed, not passed. Patient documents, clinical summary and extracted content permanently covered before saving public images. Scores are screenshot UI examples, not model benchmark accuracy. Administrative baseline only; authenticity and tampering are not assessed."
     }
   }
 }

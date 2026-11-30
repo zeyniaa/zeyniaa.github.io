@@ -147,8 +147,9 @@
     .stack-card-4 { position: sticky; top: 170px; z-index: 40; }
     .stack-card-5 { position: sticky; top: 190px; z-index: 50; }
     .stack-card-6 { position: sticky; top: 210px; z-index: 60; }
+    .stack-card-7 { position: sticky; top: 230px; z-index: 70; }
     @media (max-width: 1023px) {
-      .stack-card-1, .stack-card-2, .stack-card-3, .stack-card-4, .stack-card-5, .stack-card-6 {
+      .stack-card-1, .stack-card-2, .stack-card-3, .stack-card-4, .stack-card-5, .stack-card-6, .stack-card-7 {
         position: relative;
         top: auto;
       }
@@ -751,7 +752,7 @@
     .hyperframe-poster, .hyperframe-player { position: absolute; inset: 0; width: 100%; height: 100%; }
     .hyperframe-poster { object-fit: contain; }
     .hyperframe-player { display:block; z-index:1; aspect-ratio:16 / 9; border:0; background:#f7f6f4; object-fit:contain; }
-    .project-film[data-video-src*="simpul.mp4"] { object-fit:cover; }
+    .project-film[data-video-src*="simpul.mp4"], .project-film[data-video-src*="rehat.mp4"] { object-fit:cover; }
     .hyperframe-caption { position: static; display: flex; align-items: baseline; gap: 10px; margin-top: 8px; color: #8B6D83; pointer-events: none; }
     .hyperframe-caption span { color: #D98F84; font: 600 8px/1.2 "DM Mono",monospace; letter-spacing: .12em; }
     .hyperframe-caption b { font: 600 11px/1.2 "Plus Jakarta Sans",sans-serif; }
@@ -1152,12 +1153,30 @@
             <div class="lg:col-span-5"><div class="hyperframe-shell"><video class="hyperframe-player project-film" data-video-src="assets/videos/simpul.mp4?v=20261118fit" poster="assets/videos/simpul-poster.webp?v=20261118fit" autoplay muted loop playsinline controls preload="none" aria-label="Simpul · Connected Agentic Workflows interface preview">Your browser does not support video. <a href="assets/videos/simpul.mp4">Open the project video</a>.</video></div><div class="hyperframe-caption"><span>UI WALKTHROUGH</span><b>Simpul · Connected Agentic Workflows</b></div></div>
           </div>
         </article>
+        <!-- Case Study 02: Rehat Document Checking -->
+        <article id="rehat" data-reveal="from-left" class="stack-card-2 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4">
+              <div class="flex items-center gap-3"><span class="text-xs font-mono px-3.5 py-1 rounded-full bg-peach/80 text-twilight font-semibold border border-lilac/40">CASE STUDY 02</span><span class="text-xs font-mono text-coral font-medium">DOCUMENT AI · ADMINISTRATIVE REVIEW</span></div>
+              <h3 class="text-3xl sm:text-4xl font-serif text-twilight">Rehat: Sick Leave Document Review</h3>
+              <p class="text-sm font-sans text-mauve leading-relaxed">Built Rehat's frontend and collaborated on its AI and FastAPI backend to review sick leave documents from photos or PDFs. Local PDF reading and OCR feed a Qwen-based language model for structured extraction, followed by Python checks for missing information and inconsistent dates. The interface presents processing progress, results, reasons, and extracted text to support human review.</p>
+              <div class="grid grid-cols-3 gap-4 pt-2 border-y border-border-subtle py-4">
+                <div><span class="text-xl font-serif font-bold text-twilight">FastAPI</span><span class="text-[11px] font-mono text-mauve block">Upload &amp; processing</span></div>
+                <div><span class="text-xl font-serif font-bold text-twilight">OCR + Qwen</span><span class="text-[11px] font-mono text-mauve block">Document extraction</span></div>
+                <div><span class="text-xl font-serif font-bold text-twilight">Python rules</span><span class="text-[11px] font-mono text-mauve block">Consistency checks</span></div>
+              </div>
+              <div class="flex items-center gap-4 pt-2"><a href="https://github.com/zeyniaa/rehat" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-mono font-medium px-5 py-2.5 rounded-full bg-coral text-white hover:bg-coral-hover transition-colors shadow-sm"><span>Explore Rehat on GitHub</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a></div>
+            </div>
+            <div class="lg:col-span-5"><div class="hyperframe-shell"><video class="hyperframe-player project-film" data-video-src="assets/videos/rehat.mp4?v=20261130" poster="assets/videos/rehat-poster.webp" autoplay muted loop playsinline controls preload="none" aria-label="Rehat document review interface preview">Your browser does not support video. <a href="assets/videos/rehat.mp4">Open the project video</a>.</video></div><div class="hyperframe-caption"><span>UI WALKTHROUGH</span><b>Rehat · Document Review</b></div></div>
+          </div>
+        </article>
 
-        <article data-reveal="zoom" class="stack-card-2 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
+
+        <article data-reveal="zoom" class="stack-card-3 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
               <div class="flex items-center gap-3">
-                <span class="text-xs font-mono px-3.5 py-1 rounded-full bg-peach/80 text-twilight font-semibold border border-lilac/40">CASE STUDY 02</span>
+                <span class="text-xs font-mono px-3.5 py-1 rounded-full bg-peach/80 text-twilight font-semibold border border-lilac/40">CASE STUDY 03</span>
                 <span class="text-xs font-mono text-coral font-medium">DOCUMENT INTELLIGENCE · RAG</span>
               </div>
               <h3 class="text-3xl sm:text-4xl font-serif text-twilight">DokumenTanya: Verifiable Document Intelligence</h3>
@@ -1178,12 +1197,12 @@
           </div>
         </article>
 
-<article data-reveal="from-right" class="stack-card-3 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
+<article data-reveal="from-right" class="stack-card-4 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
               <div class="flex items-center gap-3">
                 <span class="text-xs font-mono px-3.5 py-1 rounded-full bg-peach/80 text-twilight font-semibold border border-lilac/40">
-                  CASE STUDY 03
+                  CASE STUDY 04
                 </span>
                 <span class="text-xs font-mono text-coral font-medium">PT Bali Towerindo Sentra Tbk</span>
               </div>
@@ -1225,12 +1244,12 @@
           </div>
         </article>
 
-<article data-reveal="from-left" class="stack-card-4 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
+<article data-reveal="from-left" class="stack-card-5 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
               <div class="flex items-center gap-3">
                 <span class="text-xs font-mono px-3.5 py-1 rounded-full bg-peach/80 text-twilight font-semibold border border-lilac/40">
-                  CASE STUDY 04
+                  CASE STUDY 05
                 </span>
                 <span class="text-xs font-mono text-coral font-medium">LPMQ Kementerian Agama RI</span>
               </div>
@@ -1272,12 +1291,12 @@
           </div>
         </article>
 
-<article data-reveal="zoom" class="stack-card-5 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
+<article data-reveal="zoom" class="stack-card-6 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
               <div class="flex items-center gap-3">
                 <span class="text-xs font-mono px-3.5 py-1 rounded-full bg-peach/80 text-twilight font-semibold border border-lilac/40">
-                  CASE STUDY 05
+                  CASE STUDY 06
                 </span>
                 <span class="text-xs font-mono text-coral font-medium">Datathon 2025 by Ristek UI</span>
               </div>
@@ -1319,7 +1338,7 @@
           </div>
         </article>
 
-<article data-reveal="unfold" class="stack-card-6 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
+<article data-reveal="unfold" class="stack-card-7 p-8 sm:p-10 lg:p-12 rounded-[36px] bg-white border border-lilac shadow-stack hover:border-coral transition-all">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
               <div class="flex items-center gap-3">
